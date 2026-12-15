@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ПОТОЛОК35 — натяжные потолки в Красноярске</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080B0F'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='30' font-weight='900' text-anchor='middle' fill='%235EDCCE'%3E35%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#080B0F;
+  --bg2:#0F151C;
+  --bg3:#141C25;
+  --line:rgba(255,255,255,.09);
+  --text:#F3F6F9;
+  --muted:#8B98A7;
+  --accent:#5EDCCE;
+  --accent-dim:#2E8C85;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Manrope',system-ui,sans-serif;
+  line-height:1.62;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+
+/* ---------- HEADER ---------- */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  background:rgba(8,11,15,.72);
+  backdrop-filter:blur(18px) saturate(150%);
+  -webkit-backdrop-filter:blur(18px) saturate(150%);
+  border-bottom:1px solid var(--line);
+  transition:background .3s;
+}
+header.solid{background:rgba(8,11,15,.96)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:24px}
+.logo{font-family:'Unbounded',sans-serif;font-weight:800;font-size:19px;letter-spacing:-.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:30px;list-style:none}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600;transition:color .2s;position:relative}
+.nav-links a::after{
+  content:'';position:absolute;bottom:-4px;left:0;width:0;height:2px;
+  background:var(--accent);transition:width .25s;
+}
+.nav-links a:hover{color:var(--text)}
+.nav-links a:hover::after{width:100%}
+.nav-right{display:flex;align-items:center;gap:14px}
+.nav-phone{
+  color:var(--text);text-decoration:none;font-weight:800;font-size:15px;
+  padding:11px 22px;border:1px solid rgba(94,220,206,.45);border-radius:100px;
+  transition:background .2s,color .2s,box-shadow .2s;white-space:nowrap;
+}
+.nav-phone:hover{background:var(--accent);color:#080B0F;box-shadow:0 8px 28px rgba(94,220,206,.3)}
+.burger{display:none;background:none;border:0;color:var(--text);font-size:26px;cursor:pointer;padding:4px 8px}
+
+/* ---------- HERO ---------- */
+.hero{
+  position:relative;
+  min-height:100vh;
+  display:flex;align-items:center;
+  padding:130px 0 70px;
+  overflow:hidden;
+}
+.hero-bg{
+  position:absolute;inset:0;z-index:0;
+}
+.hero-bg img{
+  width:100%;height:100%;object-fit:cover;object-position:center;
+  transform:scale(1.06);
+  filter:brightness(.42) saturate(.95);
+}
+.hero-bg::after{
+  content:'';position:absolute;inset:0;
+  background:
+    linear-gradient(180deg,rgba(8,11,15,.82) 0%,rgba(8,11,15,.55) 40%,rgba(8,11,15,.96) 100%),
+    radial-gradient(ellipse at 25% 45%,rgba(8,11,15,.35),rgba(8,11,15,.9) 70%);
+}
+.hero .wrap{position:relative;z-index:2}
+.hero-inner{max-width:760px}
+.tag{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:8px 18px;background:rgba(94,220,206,.1);
+  border:1px solid rgba(94,220,206,.3);
+  border-radius:100px;font-size:12px;font-weight:700;letter-spacing:1.5px;
+  text-transform:uppercase;color:var(--accent);margin-bottom:30px;
+  backdrop-filter:blur(8px);
+}
+.tag i{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+h1{
+  font-family:'Unbounded',sans-serif;font-weight:800;
+  font-size:clamp(36px,5.2vw,68px);line-height:1.04;letter-spacing:-2.5px;
+  text-shadow:0 4px 40px rgba(0,0,0,.6);
+}
+h1 em{font-style:normal;color:var(--accent);position:relative}
+.hero p{
+  color:#C3CEDA;font-size:18px;margin:26px 0 38px;max-width:590px;
+  text-shadow:0 2px 20px rgba(0,0,0,.7);
+}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:60px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:17px 34px;border-radius:100px;
+  font-weight:800;font-size:15px;text-decoration:none;
+  transition:transform .18s,box-shadow .25s,background .2s;
+  border:1px solid transparent;cursor:pointer;
+}
+.btn-main{background:var(--accent);color:#080B0F;box-shadow:0 10px 34px rgba(94,220,206,.28)}
+.btn-main:hover{transform:translateY(-2px);box-shadow:0 16px 44px rgba(94,220,206,.42)}
+.btn-ghost{border-color:rgba(255,255,255,.28);color:var(--text);background:rgba(255,255,255,.04);backdrop-filter:blur(8px)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+.hero-stats{display:flex;gap:50px;flex-wrap:wrap}
+.hstat b{
+  display:block;font-family:'Unbounded',sans-serif;font-size:30px;
+  font-weight:800;color:var(--accent);letter-spacing:-1.2px;line-height:1.1;
+}
+.hstat span{font-size:13px;color:var(--muted);font-weight:600}
+
+.scroll-hint{
+  position:absolute;bottom:30px;left:50%;transform:translateX(-50%);
+  color:var(--muted);font-size:11px;letter-spacing:2px;text-transform:uppercase;
+  z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px;
+}
+.scroll-hint::after{
+  content:'';width:1px;height:34px;
+  background:linear-gradient(180deg,var(--accent),transparent);
+  animation:drop 1.8s infinite;
+}
+@keyframes drop{0%{opacity:0;transform:scaleY(0)}50%{opacity:1;transform:scaleY(1)}100%{opacity:0;transform:scaleY(1) translateY(20px)}}
+
+/* ---------- HERO 3D ---------- */
+.hero{padding:120px 0 70px}
+.hero .wrap{z-index:3}
+.hero-wrap{display:flex;flex-direction:column;align-items:center;text-align:center}
+.hero-wrap .tag{margin-bottom:clamp(12px,1.6vw,18px)}
+.hero-lines{position:absolute;left:-18%;right:-18%;top:0;height:56%;z-index:1;pointer-events:none;
+  transform:perspective(720px) rotateX(66deg);transform-origin:50% 0;
+  background:
+    repeating-linear-gradient(90deg,transparent 0 118px,rgba(94,220,206,.10) 118px 119px),
+    repeating-linear-gradient(180deg,transparent 0 54px,rgba(94,220,206,.22) 54px 55px);
+  -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 26%,#000 58%,transparent 100%);
+  mask-image:linear-gradient(180deg,transparent 0%,#000 26%,#000 58%,transparent 100%);
+  animation:ceilPulse 7s ease-in-out infinite}
+.hero-lines::after{content:"";position:absolute;left:50%;top:36%;width:820px;height:520px;
+  transform:translate(-50%,-50%);background:radial-gradient(ellipse,rgba(94,220,206,.22),transparent 62%)}
+@keyframes ceilPulse{0%,100%{opacity:.65}50%{opacity:1}}
+.hero-fx{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.hero-stage{position:relative;z-index:3;width:min(100%,900px);margin:0 auto clamp(8px,1.4vw,18px);
+  padding-bottom:8.6%;perspective:1100px}
+.hero-word{display:flex;align-items:flex-end;width:100%;transform-style:preserve-3d;
+  transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));
+  transition:transform .3s ease-out;will-change:transform}
+.hl{flex:var(--w) 1 0;min-width:0;display:block;opacity:0;translate:0 38px;
+  transition:opacity .85s cubic-bezier(.22,1,.36,1) calc(var(--i) * 70ms + 140ms),
+    translate .95s cubic-bezier(.22,1,.36,1) calc(var(--i) * 70ms + 140ms)}
+.hero-stage.in .hl{opacity:1;translate:0 0}
+.hl img{display:block;width:100%;height:auto;user-select:none;pointer-events:none;
+  filter:drop-shadow(0 18px 28px rgba(0,0,0,.55)) drop-shadow(0 0 20px rgba(94,220,206,.16))}
+.hero-35{position:absolute;right:1%;top:30%;width:29%;z-index:4;pointer-events:none;opacity:0;translate:0 26px;
+  transition:opacity .9s ease .6s,translate 1s cubic-bezier(.22,1,.36,1) .6s;
+  animation:numFloat 6.4s ease-in-out 1.8s infinite;will-change:translate}
+.hero-stage.in .hero-35{opacity:1;translate:0 0}
+.hero-35 img{display:block;width:100%;height:auto;
+  filter:drop-shadow(0 22px 32px rgba(0,0,0,.55)) drop-shadow(0 0 28px rgba(62,214,198,.4))}
+@keyframes numFloat{0%,100%{translate:0 0}50%{translate:0 -7px}}
+.hero-sheen{position:absolute;left:0;right:0;top:0;height:62%;z-index:5;pointer-events:none;overflow:hidden;
+  mix-blend-mode:screen;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent 100%);mask-image:linear-gradient(180deg,#000 70%,transparent 100%)}
+.hero-sheen::before{content:"";position:absolute;top:-25%;bottom:-25%;left:0;width:34%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.55) 42%,rgba(94,220,206,.45) 54%,transparent);
+  transform:translateX(-160%) skewX(-16deg);animation:sheen 5.4s ease-in-out 1.5s infinite}
+@keyframes sheen{0%{transform:translateX(-160%) skewX(-16deg)}42%{transform:translateX(460%) skewX(-16deg)}100%{transform:translateX(460%) skewX(-16deg)}}
+.hero-wrap > .tag,.hero-wrap > h1,.hero-wrap > p,.hero-wrap > .btns,.hero-wrap > .hero-stats{
+  opacity:0;transform:translateY(18px);animation:heroUp .95s cubic-bezier(.22,1,.36,1) forwards}
+.hero-wrap > .tag{animation-delay:.08s}
+.hero-wrap > h1{animation-delay:.24s}
+.hero-wrap > p{animation-delay:.34s}
+.hero-wrap > .btns{animation-delay:.44s}
+.hero-wrap > .hero-stats{animation-delay:.54s}
+@keyframes heroUp{to{opacity:1;transform:none}}
+.hero-wrap h1{font-size:clamp(34px,4.6vw,60px);letter-spacing:-2px}
+.hero-wrap > p{margin:clamp(12px,1.8vw,18px) auto clamp(22px,3vw,32px);max-width:640px;font-size:17px}
+.hero-wrap .btns{justify-content:center;margin-bottom:clamp(28px,3.4vw,42px)}
+.hero-wrap .hero-stats{justify-content:center}
+.hero-bg img{will-change:transform}
+@media(max-width:820px){
+  .hero{padding:110px 0 64px}
+  .hero-35{top:31%;width:30%}
+  .hero-wrap h1{font-size:clamp(30px,8vw,40px);letter-spacing:-1.4px}
+  .hero-wrap > p{font-size:16px}
+  .hero-stats{justify-content:center;gap:22px 30px}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-lines,.hero-sheen::before,.hl,.hero-35,.hero-wrap > *{animation:none!important;transition:none!important;opacity:1!important;translate:0 0!important;transform:none!important}
+  .hero-fx{display:none}
+}
+
+/* ---------- 3D-ИСТОРИЯ ПОТОЛКА ---------- */
+.ceil-story{position:relative;height:320vh;padding:0;background:var(--bg);z-index:2}
+.ceil-story__pin{position:sticky;top:0;height:100svh;min-height:640px;display:flex;align-items:center;
+  overflow:hidden;padding:clamp(76px,9vh,104px) 0 clamp(20px,3vh,34px);
+  background:radial-gradient(ellipse at 50% 38%,rgba(20,44,52,.55),transparent 62%),var(--bg)}
+.ceil-story__pin::before{content:"";position:absolute;left:0;right:0;top:0;height:150px;z-index:1;pointer-events:none;
+  background:linear-gradient(180deg,var(--bg),transparent)}
+.ceil-story__pin::after{content:"";position:absolute;left:0;right:0;bottom:0;height:130px;z-index:1;pointer-events:none;
+  background:linear-gradient(0deg,var(--bg),transparent)}
+.ceil-story__bg{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ceil-bg__blob{position:absolute;border-radius:50%;filter:blur(70px);will-change:transform}
+.ceil-bg__blob--a{width:46vw;height:46vw;left:-14vw;top:-18vw;background:radial-gradient(circle,rgba(94,220,206,.16),transparent 66%);animation:ceilBlob 18s ease-in-out infinite alternate}
+.ceil-bg__blob--b{width:42vw;height:42vw;right:-12vw;bottom:-20vw;background:radial-gradient(circle,rgba(40,110,160,.24),transparent 66%);animation:ceilBlob 23s ease-in-out -9s infinite alternate-reverse}
+@keyframes ceilBlob{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(4vw,3vw,0) scale(1.12)}}
+.ceil-bg__plan{position:absolute;right:-2vw;top:50%;width:min(52vw,700px);height:auto;color:var(--accent);opacity:.85;
+  transform:translate3d(0,calc(-50% + var(--py,0px)),0) rotate(-2deg);will-change:transform;transition:transform .2s linear}
+.cp-contour{opacity:.16}
+.cp-led{stroke:var(--accent);opacity:.5;filter:drop-shadow(0 0 6px rgba(94,220,206,.45))}
+.cp-flow{stroke:#CFFBF5;opacity:.85;filter:drop-shadow(0 0 8px rgba(94,220,206,.85));stroke-dasharray:90 560;animation:cpFlow 7s linear infinite}
+@keyframes cpFlow{to{stroke-dashoffset:-650}}
+.cp-spot{fill:#FFE3BE;opacity:.6}
+.cp-dim{stroke:var(--accent);opacity:.55}
+.cp-dim path{stroke-dasharray:9 7;animation:cpDash 10s linear infinite}
+.cp-dim path[fill="currentColor"]{stroke:none;animation:none}
+@keyframes cpDash{to{stroke-dashoffset:-160}}
+.cp-cross{stroke:var(--accent);opacity:.25}
+.cp-wave{stroke:var(--accent);opacity:.2;stroke-dasharray:4 9;animation:cpWave 12s linear infinite}
+@keyframes cpWave{to{stroke-dashoffset:-130}}
+.ceil-bg__mark{position:absolute;font-family:inherit;font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;
+  color:rgba(220,244,240,.6);border:1px solid rgba(94,220,206,.24);background:rgba(8,11,15,.58);padding:6px 12px;
+  border-radius:100px;backdrop-filter:blur(4px);animation:ceilMarkFloat 9s ease-in-out infinite}
+.ceil-bg__mark--a{right:3%;top:14%;animation-delay:-1s}
+.ceil-bg__mark--b{right:36%;bottom:12%;animation-delay:-4s}
+.ceil-bg__mark--c{left:2%;top:12.5%;animation-delay:-6s}
+.ceil-bg__mark--d{left:44%;bottom:16%;animation-delay:-8s}
+@keyframes ceilMarkFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.ceil-story__wrap{position:relative;z-index:2;display:grid;width:min(1200px,92vw);margin:0 auto;
+  grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);
+  grid-template-areas:"head head" "screen side" "crew crew";
+  gap:clamp(12px,1.8vh,22px) clamp(24px,3.4vw,54px);align-items:center;
+  transition:opacity .45s ease,transform .55s cubic-bezier(.22,1,.36,1)}
+.ceil-story.is-out .ceil-story__wrap{opacity:.92;transform:translateY(-14px) scale(.99)}
+.ceil-head{grid-area:head;max-width:840px}
+.ceil-head .sec-eyebrow{margin-bottom:8px}
+.ceil-head h2{font-family:'Unbounded',sans-serif;font-weight:800;font-size:clamp(26px,3.1vw,42px);
+  line-height:1.08;letter-spacing:-1.6px}
+.ceil-head h2 em{font-style:normal;color:var(--accent)}
+.ceil-head p{margin-top:8px;color:var(--muted);font-size:clamp(14px,1.15vw,16px);max-width:640px;line-height:1.55}
+.ceil-screen{grid-area:screen;position:relative;border-radius:22px;overflow:hidden;background:#05090D;
+  border:1px solid rgba(94,220,206,.22);aspect-ratio:16/10;align-self:center;
+  box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 60px rgba(94,220,206,.10)}
+.ceil-screen img{display:block;width:100%;height:100%;object-fit:cover;user-select:none;pointer-events:none}
+.ceil-screen::after{content:"";position:absolute;inset:0;border-radius:22px;pointer-events:none;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.05),inset 0 0 70px rgba(0,0,0,.45)}
+.ceil-tag{position:absolute;left:14px;top:14px;z-index:3;display:inline-flex;align-items:center;gap:8px;
+  padding:6px 12px;border-radius:100px;background:rgba(8,11,15,.62);backdrop-filter:blur(8px);
+  border:1px solid rgba(94,220,206,.32);font-size:10.5px;font-weight:800;
+  letter-spacing:1.1px;text-transform:uppercase;color:var(--accent)}
+.ceil-tag i{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent);
+  animation:ceilPulse 1.8s ease-in-out infinite}
+@keyframes ceilPulse{0%,100%{opacity:1}50%{opacity:.25}}
+.ceil-side{grid-area:side;display:flex;flex-direction:column;justify-content:center;gap:18px;min-width:0}
+.ceil-steps{position:relative;min-height:clamp(230px,31vh,300px)}
+.ceil-step{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;
+  opacity:0;transform:translateY(20px);transition:opacity .45s ease,transform .6s cubic-bezier(.22,1,.36,1);
+  pointer-events:none}
+.ceil-step.is-active{opacity:1;transform:none}
+.ceil-step__n{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.ceil-step h3{font-family:'Unbounded',sans-serif;font-weight:800;font-size:clamp(19px,1.8vw,25px);
+  line-height:1.16;letter-spacing:-.6px;margin-bottom:10px}
+.ceil-step p{color:#AEBBC8;font-size:15px;line-height:1.6;margin:0 0 16px}
+.ceil-step__who{display:flex;flex-wrap:wrap;gap:8px}
+.ceil-step__who span{display:inline-flex;align-items:center;padding:6px 12px;border-radius:100px;
+  border:1px solid var(--line);background:rgba(20,28,37,.65);font-size:12px;font-weight:700;color:#DCE6F0}
+.ceil-step__who span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent);margin-right:7px}
+.ceil-progress{height:2px;background:rgba(255,255,255,.1);border-radius:2px;overflow:hidden}
+.ceil-progress i{display:block;height:100%;width:0;background:var(--accent);
+  box-shadow:0 0 12px rgba(94,220,206,.8);transition:width .12s linear}
+.ceil-crew{grid-area:crew;display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  padding:12px 18px;border:1px solid var(--line);border-radius:16px;background:rgba(20,28,37,.6);
+  backdrop-filter:blur(8px)}
+.ceil-crew__faces{display:flex;flex:none}
+.ceil-crew__faces span{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+  font-family:'Unbounded',sans-serif;font-size:11px;font-weight:800;color:#081012;
+  background:linear-gradient(145deg,#8FF0E4,#3CA99E);border:2px solid var(--bg);
+  margin-left:-8px;box-shadow:0 4px 12px rgba(0,0,0,.4)}
+.ceil-crew__faces span:first-child{margin-left:0}
+.ceil-crew__faces span:nth-child(2){background:linear-gradient(145deg,#C7D6E6,#6F8499)}
+.ceil-crew__faces span:nth-child(3){background:linear-gradient(145deg,#FFE2B4,#D99A4C)}
+.ceil-crew p{margin:0;font-size:13.5px;line-height:1.5;color:#C9D4DF;flex:1 1 320px}
+.ceil-crew p b{color:var(--text);font-weight:800}
+.ceil-next{display:inline-flex;align-items:center;gap:8px;flex:none;font-size:12px;font-weight:800;
+  letter-spacing:1.2px;text-transform:uppercase;color:var(--accent);white-space:nowrap}
+.ceil-next i{font-style:normal;animation:ceilDown 1.6s ease-in-out infinite}
+@keyframes ceilDown{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+@media(max-width:1024px){
+  .ceil-story{height:300vh}
+  .ceil-story__pin{min-height:0}
+  .ceil-story__wrap{grid-template-columns:1fr;grid-template-areas:"head" "screen" "side" "crew";
+    gap:14px;align-content:center}
+  .ceil-head p{display:none}
+  .ceil-steps{min-height:clamp(170px,22vh,210px)}
+  .ceil-step{justify-content:flex-start;padding-top:2px}
+  .ceil-crew{padding:10px 14px}
+  .ceil-crew p{font-size:12.5px}
+  .ceil-next{display:none}
+  .ceil-bg__plan{width:min(120vw,760px);right:-46vw;top:32%;opacity:.7}
+  .ceil-bg__mark--b,.ceil-bg__mark--d{display:none}
+  .ceil-bg__mark--a{right:4%;top:10%}
+  .ceil-bg__mark--c{left:auto;right:42%;top:19%}
+}
+@media(max-width:560px){
+  .ceil-story{height:280vh}
+  .ceil-story__pin{padding:70px 0 14px}
+  .ceil-story__wrap{gap:10px}
+  .ceil-head h2{font-size:24px;letter-spacing:-.8px}
+  .ceil-screen{border-radius:16px}
+  .ceil-tag{left:10px;top:10px;padding:5px 10px;font-size:9px}
+  .ceil-steps{min-height:190px}
+  .ceil-step__n{font-size:10px;margin-bottom:6px}
+  .ceil-step h3{font-size:18px;margin-bottom:6px}
+  .ceil-step p{font-size:13px;line-height:1.5;margin-bottom:10px}
+  .ceil-step__who span{font-size:11px;padding:5px 10px}
+  .ceil-crew{gap:10px;padding:10px 12px;border-radius:14px}
+  .ceil-crew__faces span{width:28px;height:28px;font-size:9.5px}
+  .ceil-crew p{font-size:11.5px;flex-basis:200px}
+  .ceil-progress{margin-top:2px}
+  .ceil-bg__plan{width:150vw;right:-72vw;top:28%;opacity:.5}
+  .ceil-bg__mark{font-size:9px;padding:5px 8px}
+  .ceil-bg__mark--c{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .ceil-story{height:auto}
+  .ceil-story__pin{position:relative;height:auto;min-height:0;padding:96px 0 64px}
+  .ceil-story__wrap{grid-template-columns:1fr;grid-template-areas:"head" "screen" "side" "crew";gap:20px}
+  .ceil-head p{display:block}
+  .ceil-steps{min-height:0;display:grid;gap:18px}
+  .ceil-step{position:static;inset:auto;opacity:1;transform:none;pointer-events:auto}
+  .ceil-progress{display:none}
+  .ceil-story.is-out .ceil-story__wrap{opacity:1;transform:none}
+  .ceil-tag i,.ceil-next i{animation:none}
+  .ceil-bg__plan{transform:translate3d(0,-50%,0) rotate(-2deg)}
+  .ceil-bg__blob,.ceil-bg__mark,.cp-flow,.cp-dim path,.cp-wave{animation:none}
+}
+
+/* ---------- SECTIONS ---------- */
+section{padding:110px 0;position:relative}
+.sec-head{margin-bottom:56px;max-width:680px}
+.sec-eyebrow{
+  font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;
+  color:var(--accent);margin-bottom:16px;
+}
+.sec-head h2{
+  font-family:'Unbounded',sans-serif;font-size:clamp(28px,3.4vw,44px);
+  font-weight:800;letter-spacing:-1.6px;line-height:1.12;
+}
+.sec-head p{color:var(--muted);margin-top:16px;font-size:16.5px}
+
+/* ---------- SERVICES с фото ---------- */
+.services{background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc{
+  position:relative;border-radius:20px;overflow:hidden;
+  border:1px solid var(--line);background:var(--bg3);
+  transition:transform .3s,border-color .3s,box-shadow .3s;
+  min-height:330px;display:flex;flex-direction:column;justify-content:flex-end;
+}
+.svc:hover{transform:translateY(-6px);border-color:rgba(94,220,206,.45);box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.svc-img{position:absolute;inset:0;z-index:0}
+.svc-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.svc:hover .svc-img img{transform:scale(1.07)}
+.svc-img::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(8,11,15,.1) 0%,rgba(8,11,15,.72) 55%,rgba(8,11,15,.96) 100%);
+}
+.svc-body{position:relative;z-index:2;padding:26px 24px 24px}
+.svc-body h3{font-size:18.5px;font-weight:800;margin-bottom:8px;letter-spacing:-.3px}
+.svc-body p{color:#AEBBc8;font-size:14px;line-height:1.55}
+.svc-price{
+  display:inline-block;margin-top:14px;padding:6px 14px;
+  background:rgba(94,220,206,.14);border:1px solid rgba(94,220,206,.35);
+  border-radius:100px;font-size:13px;font-weight:800;color:var(--accent);
+}
+
+/* ---------- GALLERY ---------- */
+.gallery{background:var(--bg)}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gal{
+  position:relative;border-radius:18px;overflow:hidden;
+  border:1px solid var(--line);aspect-ratio:1/1.1;cursor:pointer;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.gal:nth-child(1),.gal:nth-child(6){aspect-ratio:auto;grid-row:span 1}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s,filter .4s;filter:brightness(.9)}
+.gal:hover img{transform:scale(1.08);filter:brightness(1.02)}
+.gal:hover{box-shadow:0 22px 60px rgba(0,0,0,.6);border-color:rgba(94,220,206,.4)}
+.gal-label{
+  position:absolute;left:0;right:0;bottom:0;padding:22px 18px 16px;
+  background:linear-gradient(180deg,transparent,rgba(8,11,15,.92));
+  font-size:13px;font-weight:700;color:#E2EAF2;
+  transform:translateY(4px);transition:transform .3s;
+}
+.gal:hover .gal-label{transform:translateY(0)}
+.gal-label small{display:block;font-size:11.5px;color:var(--accent);font-weight:700;margin-top:3px;letter-spacing:.4px}
+
+/* ---------- PRICES ---------- */
+.prices{background:linear-gradient(180deg,var(--bg2) 0%,var(--bg) 100%)}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start}
+.pcard{
+  background:rgba(20,28,37,.7);border:1px solid var(--line);border-radius:22px;
+  padding:38px 32px;position:relative;transition:border-color .3s,transform .3s;
+  backdrop-filter:blur(10px);
+}
+.pcard:hover{transform:translateY(-4px)}
+.pcard.best{
+  border-color:var(--accent);
+  background:linear-gradient(180deg,rgba(94,220,206,.08),rgba(20,28,37,.9));
+  box-shadow:0 20px 60px rgba(94,220,206,.1);
+}
+.best-tag{
+  position:absolute;top:-13px;left:32px;background:var(--accent);color:#080B0F;
+  font-size:10.5px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;
+  padding:6px 15px;border-radius:100px;
+}
+.pcard h3{font-size:13px;color:var(--muted);font-weight:800;text-transform:uppercase;letter-spacing:1.4px;margin-bottom:18px}
+.pnum{font-family:'Unbounded',sans-serif;font-size:38px;font-weight:800;letter-spacing:-1.8px;line-height:1}
+.pnum small{font-size:15px;color:var(--muted);font-weight:600;letter-spacing:0}
+.pcard ul{list-style:none;margin-top:26px}
+.pcard li{
+  padding:11px 0;font-size:14.5px;color:#A5B2C0;
+  border-top:1px solid var(--line);display:flex;gap:11px;align-items:flex-start;
+}
+.pcard li::before{content:'✓';color:var(--accent);font-weight:800;flex-shrink:0}
+
+/* ---------- CALC ---------- */
+.calc-wrap{
+  background:linear-gradient(135deg,rgba(20,40,48,.9),rgba(15,21,28,.95));
+  border:1px solid var(--line);border-radius:24px;padding:48px;
+  display:grid;grid-template-columns:1fr 1fr;gap:48px;
+  position:relative;overflow:hidden;
+}
+.calc-wrap::before{
+  content:'';position:absolute;top:-40%;right:-15%;width:500px;height:500px;
+  background:radial-gradient(circle,rgba(94,220,206,.12),transparent 65%);
+  pointer-events:none;
+}
+.field{margin-bottom:24px;position:relative;z-index:2}
+.field label{
+  display:block;font-size:12px;font-weight:800;color:var(--muted);
+  margin-bottom:10px;text-transform:uppercase;letter-spacing:1.1px;
+}
+.field input,.field select{
+  width:100%;padding:15px 17px;border-radius:13px;
+  background:rgba(8,11,15,.75);border:1px solid var(--line);
+  color:var(--text);font-family:inherit;font-size:15.5px;font-weight:600;
+  outline:none;transition:border-color .2s,box-shadow .2s;
+  -webkit-appearance:none;appearance:none;
+}
+.field select{
+  background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235EDCCE' stroke-width='1.8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 17px center;padding-right:44px;
+}
+.field input:focus,.field select:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(94,220,206,.12)}
+.calc-res{
+  background:rgba(8,11,15,.7);border:1px solid var(--line);border-radius:18px;
+  padding:36px;display:flex;flex-direction:column;justify-content:center;
+  position:relative;z-index:2;
+}
+.calc-res .cap{font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:1.3px}
+.calc-res .sum{
+  font-family:'Unbounded',sans-serif;font-size:clamp(38px,4vw,52px);
+  font-weight:800;letter-spacing:-2.5px;color:var(--accent);margin:10px 0 4px;
+}
+.calc-res .note{color:var(--muted);font-size:14px;line-height:1.55}
+
+/* ---------- FAQ ---------- */
+.faq-item{
+  border-bottom:1px solid var(--line);padding:26px 0;cursor:pointer;
+  transition:padding .2s;
+}
+.faq-item summary{
+  font-weight:700;font-size:17.5px;list-style:none;
+  display:flex;justify-content:space-between;gap:22px;align-items:center;
+  transition:color .2s;
+}
+.faq-item summary:hover{color:var(--accent)}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{
+  content:'+';color:var(--accent);font-size:24px;line-height:1;
+  font-weight:400;flex-shrink:0;transition:transform .25s;
+}
+.faq-item[open] summary::after{content:'–'}
+.faq-item p{color:var(--muted);margin-top:16px;font-size:15.5px;max-width:820px;line-height:1.68}
+
+/* ---------- CTA ---------- */
+.cta-sec{position:relative;overflow:hidden;padding:0}
+.cta-bg{position:absolute;inset:0;z-index:0}
+.cta-bg img{width:100%;height:100%;object-fit:cover;filter:brightness(.32) saturate(.9)}
+.cta-bg::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(8,11,15,.94),rgba(20,40,48,.78));
+}
+.cta-inner{position:relative;z-index:2;padding:110px 0;text-align:center}
+.cta-inner h2{
+  font-family:'Unbounded',sans-serif;font-size:clamp(28px,3.6vw,48px);
+  font-weight:800;letter-spacing:-1.8px;line-height:1.1;margin-bottom:18px;
+}
+.cta-inner p{color:#B8C4D2;margin:0 auto 36px;max-width:540px;font-size:17px}
+.cta-phone{
+  display:inline-block;font-family:'Unbounded',sans-serif;font-size:clamp(22px,3vw,34px);
+  font-weight:800;color:var(--text);text-decoration:none;
+  padding:20px 44px;border:1px solid rgba(94,220,206,.5);border-radius:100px;
+  transition:background .25s,color .25s,box-shadow .25s;
+}
+.cta-phone:hover{background:var(--accent);color:#080B0F;box-shadow:0 18px 50px rgba(94,220,206,.35)}
+.cta-sub{margin-top:22px;font-size:13.5px;color:var(--muted)}
+
+/* ---------- FOOTER ---------- */
+footer{border-top:1px solid var(--line);padding:44px 0;color:var(--muted);font-size:14px;background:var(--bg)}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+.foot b{color:var(--text);font-weight:700}
+
+/* ---------- REVEAL ---------- */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1)}
+.rv.on{opacity:1;transform:none}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width:1024px){
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .gal-grid{grid-template-columns:repeat(2,1fr)}
+  .price-grid{grid-template-columns:1fr;max-width:520px}
+}
+@media(max-width:820px){
+  .nav-links{display:none}
+  .burger{display:block}
+  .nav-phone{padding:9px 16px;font-size:13.5px}
+  .calc-wrap{grid-template-columns:1fr;padding:32px 24px;gap:32px}
+  section{padding:74px 0}
+  .hero{min-height:auto;padding:120px 0 70px}
+  .hero-stats{gap:30px}
+  .hstat b{font-size:24px}
+  .svc-grid{grid-template-columns:1fr}
+  .svc{min-height:280px}
+  .cta-inner{padding:80px 0}
+  .scroll-hint{display:none}
+}
+@media(max-width:560px){
+  .gal-grid{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+  .btns{flex-direction:column;gap:12px}
+  .nav{height:66px}
+  h1{letter-spacing:-1.6px}
+  .calc-res .sum{font-size:36px}
+  .cta-phone{font-size:20px;padding:16px 28px}
+}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <div class="logo">ПОТОЛОК<span>35</span></div>
+    <ul class="nav-links">
+      <li><a href="#services">Услуги</a></li>
+      <li><a href="#gallery">Работы</a></li>
+      <li><a href="#prices">Цены</a></li>
+      <li><a href="#calc">Расчёт</a></li>
+      <li><a href="#faq">Вопросы</a></li>
+    </ul>
+    <div class="nav-right">
+      <a class="nav-phone" href="tel:+73912000000">+7 (391) 200-00-00</a>
+      <button class="burger" id="burger" aria-label="Меню">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <img src="img/hero.jpg" alt="Гостиная с натяжным потолком и подсветкой">
+  </div>
+  <div class="hero-lines" aria-hidden="true"></div>
+  <canvas class="hero-fx" id="heroFx" aria-hidden="true"></canvas>
+  <div class="wrap hero-wrap">
+    <div class="tag"><i></i>Красноярск · с 2012 года</div>
+    <div class="hero-stage" id="heroStage">
+      <div class="hero-word" id="heroWord" role="img" aria-label="ПОТОЛОК 35 — натяжные потолки в Красноярске">
+        <span class="hl" style="--w:298;--i:0"><img src="img/hero/word-1.png" alt="" width="298" height="312"></span>
+        <span class="hl" style="--w:326;--i:1"><img src="img/hero/word-2.png" alt="" width="326" height="312"></span>
+        <span class="hl" style="--w:290;--i:2"><img src="img/hero/word-3.png" alt="" width="290" height="312"></span>
+        <span class="hl" style="--w:327;--i:3"><img src="img/hero/word-4.png" alt="" width="327" height="312"></span>
+        <span class="hl" style="--w:335;--i:4"><img src="img/hero/word-5.png" alt="" width="335" height="312"></span>
+        <span class="hl" style="--w:326;--i:5"><img src="img/hero/word-6.png" alt="" width="326" height="312"></span>
+        <span class="hl" style="--w:310;--i:6"><img src="img/hero/word-7.png" alt="" width="310" height="312"></span>
+      </div>
+      <div class="hero-35" id="hero35" aria-hidden="true">
+        <img src="img/hero/35.png" alt="" width="1644" height="874">
+      </div>
+      <span class="hero-sheen" aria-hidden="true"></span>
+    </div>
+    <h1>Натяжные потолки<br>за <em>один день</em></h1>
+    <p>Замер бесплатно, монтаж за 3–4 часа. Европейское полотно, гарантия 15 лет, уборка после работы. Работаем по всему городу и пригороду.</p>
+    <div class="btns">
+      <a class="btn btn-main" href="#calc">Рассчитать стоимость</a>
+      <a class="btn btn-ghost" href="#gallery">Смотреть работы</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hstat"><b>12 лет</b><span>на рынке Красноярска</span></div>
+      <div class="hstat"><b>4 800+</b><span>установленных потолков</span></div>
+      <div class="hstat"><b>15 лет</b><span>гарантия на полотно</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3D-ПОТОЛОК: КАК ЭТО ДЕЛАЕМ -->
+<section class="ceil-story" id="ceiling" aria-label="Как мы делаем натяжной потолок">
+  <div class="ceil-story__pin">
+    <div class="ceil-story__bg" aria-hidden="true">
+      <span class="ceil-bg__blob ceil-bg__blob--a"></span>
+      <span class="ceil-bg__blob ceil-bg__blob--b"></span>
+      <svg class="ceil-bg__plan" viewBox="0 0 760 640" fill="none">
+        <g class="cp-contour" stroke="currentColor" stroke-width="2.4" stroke-linecap="square">
+          <rect x="96" y="150" width="560" height="360" rx="4"/>
+        </g>
+        <g class="cp-led" stroke-width="2.2" stroke-linecap="round">
+          <rect x="128" y="182" width="496" height="296" rx="2"/>
+          <path d="M236 182 V478"/>
+          <path d="M524 182 V478"/>
+        </g>
+        <rect class="cp-flow" x="128" y="182" width="496" height="296" rx="2" stroke-width="3"/>
+        <g class="cp-spot">
+          <circle cx="186" cy="238" r="7"/><circle cx="186" cy="330" r="7"/><circle cx="186" cy="422" r="7"/>
+          <circle cx="574" cy="238" r="7"/><circle cx="574" cy="330" r="7"/><circle cx="574" cy="422" r="7"/>
+        </g>
+        <g class="cp-dim" stroke-width="1.5">
+          <path d="M96 100 H656"/>
+          <path d="M96 88 V112"/><path d="M656 88 V112"/>
+          <path d="M96 100 l12 -5 v10 z" fill="currentColor" stroke="none"/>
+          <path d="M656 100 l-12 -5 v10 z" fill="currentColor" stroke="none"/>
+          <path d="M700 150 V510"/>
+          <path d="M688 150 H712"/><path d="M688 510 H712"/>
+        </g>
+        <g class="cp-cross" stroke-width="1.4">
+          <path d="M68 122 h18 M77 113 v18"/><path d="M674 122 h18 M683 113 v18"/>
+          <path d="M68 538 h18 M77 529 v18"/><path d="M674 538 h18 M683 529 v18"/>
+        </g>
+        <g class="cp-wave" stroke-width="1.2">
+          <path d="M150 590 C 240 574, 310 606, 400 590 S 560 574, 640 590"/>
+          <path d="M170 606 C 260 590, 330 622, 420 606 S 570 590, 645 606"/>
+        </g>
+      </svg>
+      <span class="ceil-bg__mark ceil-bg__mark--a">4 800+ потолков</span>
+      <span class="ceil-bg__mark ceil-bg__mark--b">гарантия 15 лет</span>
+      <span class="ceil-bg__mark ceil-bg__mark--c">3–4 часа</span>
+      <span class="ceil-bg__mark ceil-bg__mark--d">замер бесплатно</span>
+    </div>
+    <div class="ceil-story__wrap">
+      <div class="ceil-head">
+        <div class="sec-eyebrow">3D · Потолок в деталях</div>
+        <h2>Потолок <em>делают наши руки</em></h2>
+        <p>Листайте — полотно натянется, зажгутся световые линии, и комната станет готовой. А сразу после — что именно мы делаем и сколько это стоит.</p>
+      </div>
+      <div class="ceil-screen">
+        <img id="ceilFrame" src="img/ceiling/frame-00.webp" alt="3D-комната с натяжным потолком, световыми линиями и подсветкой" width="1000" height="625" decoding="async">
+        <span class="ceil-tag"><i></i>3D-сцена · ПОТОЛОК35</span>
+      </div>
+      <div class="ceil-side">
+        <div class="ceil-steps" id="ceilSteps">
+          <article class="ceil-step is-active" data-step="0">
+            <span class="ceil-step__n">01 / Замер</span>
+            <h3>Приезжает наш замерщик</h3>
+            <p>Бесплатно и в удобное время: показывает образцы полотен и называет точную цену на месте. Замер ни к чему не обязывает.</p>
+            <div class="ceil-step__who"><span>Бесплатный замер</span><span>В удобное время</span></div>
+          </article>
+          <article class="ceil-step" data-step="1">
+            <span class="ceil-step__n">02 / Полотно</span>
+            <h3>Монтажники натягивают полотно</h3>
+            <p>Мембрана встаёт по периметру без складок. Комната 18–25 м² — 3–4 часа, мебель сдвигаем сами, выносить ничего не нужно.</p>
+            <div class="ceil-step__who"><span>3–4 часа</span><span>Мебель сдвигаем сами</span></div>
+          </article>
+          <article class="ceil-step" data-step="2">
+            <span class="ceil-step__n">03 / Свет</span>
+            <h3>Зажигаются световые линии</h3>
+            <p>Подключаем LED-профиль, световые линии и точечные светильники — как на 3D-сцене. Монтаж электрики включён.</p>
+            <div class="ceil-step__who"><span>LED-линии</span><span>Точечный свет</span></div>
+          </article>
+          <article class="ceil-step" data-step="3">
+            <span class="ceil-step__n">04 / Готово</span>
+            <h3>Остаётся только потолок</h3>
+            <p>Убираем за собой и проверяем каждый шов. Гарантия 15 лет на полотно, 4 800+ потолков в Красноярске с 2012 года.</p>
+            <div class="ceil-step__who"><span>Уборка после работы</span><span>Гарантия 15 лет</span></div>
+          </article>
+        </div>
+        <div class="ceil-progress" aria-hidden="true"><i id="ceilBar"></i></div>
+      </div>
+      <div class="ceil-crew">
+        <div class="ceil-crew__faces" aria-hidden="true"><span>З</span><span>М</span><span>Э</span></div>
+        <p><b>Люди, которые делают потолок:</b> замерщик, монтажники и электрик — команда ПОТОЛОК35. Красноярск, с 2012 года: 4 800+ объектов и гарантия 15 лет на полотно.</p>
+        <a class="ceil-next" href="#services">Дальше — услуги <i>&darr;</i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="sec-eyebrow">Услуги</div>
+      <h2>Что мы делаем</h2>
+      <p>От замера до уборки — всё включено в стоимость. Работаем с полотнами Германии и Бельгии.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc rv">
+        <div class="svc-img"><img src="img/mat.jpg" alt="Матовый натяжной потолок в спальне" loading="lazy"></div>
+        <div class="svc-body">
+          <h3>Матовые потолки</h3>
+          <p>Классика без бликов. Не отвлекает, подходит для спальни и гостиной.</p>
+          <div class="svc-price">от 450 ₽/м²</div>
+        </div>
+      </article>
+      <article class="svc rv">
+        <div class="svc-img"><img src="img/gloss.jpg" alt="Глянцевый натяжной потолок на кухне" loading="lazy"></div>
+        <div class="svc-body">
+          <h3>Глянцевые</h3>
+          <p>Визуально поднимают потолок на 30–40 см. Для низких комнат и кухонь.</p>
+          <div class="svc-price">от 590 ₽/м²</div>
+        </div>
+      </article>
+      <article class="svc rv">
+        <div class="svc-img"><img src="img/led.jpg" alt="Потолок со световыми линиями" loading="lazy"></div>
+        <div class="svc-body">
+          <h3>С подсветкой</h3>
+          <p>Световые линии, точечные светильники, LED-профиль под дизайн-проект.</p>
+          <div class="svc-price">от 890 ₽/м²</div>
+        </div>
+      </article>
+      <article class="svc rv">
+        <div class="svc-img"><img src="img/twolevel.jpg" alt="Двухуровневый потолок" loading="lazy"></div>
+        <div class="svc-body">
+          <h3>Двухуровневые</h3>
+          <p>Зонирование комнаты, скрытые карнизы, ниши под подсветку. Сложные формы.</p>
+          <div class="svc-price">по проекту</div>
+        </div>
+      </article>
+      <article class="svc rv">
+        <div class="svc-img"><img src="img/bath.jpg" alt="Влагостойкий потолок в ванной" loading="lazy"></div>
+        <div class="svc-body">
+          <h3>Влагостойкие</h3>
+          <p>Для ванной и санузла. Не боится пара, плесени и перепадов температуры.</p>
+          <div class="svc-price">от 520 ₽/м²</div>
+        </div>
+      </article>
+      <article class="svc rv">
+        <div class="svc-img"><img src="img/hero.jpg" alt="Ремонт натяжного потолка" loading="lazy"></div>
+        <div class="svc-body">
+          <h3>Ремонт полотна</h3>
+          <p>Порвали, затопили, провисло — приедем на следующий день. Часто без замены.</p>
+          <div class="svc-price">от 1 500 ₽</div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="gallery">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="sec-eyebrow">Портфолио</div>
+      <h2>Наши работы</h2>
+      <p>Более 4 800 объектов в Красноярске и крае. Реальные квартиры, офисы, коммерческие помещения.</p>
+    </div>
+    <div class="gal-grid">
+      <figure class="gal rv">
+        <img src="img/led.jpg" alt="Гостиная со световыми линиями" loading="lazy">
+        <div class="gal-label">Гостиная, 28 м²<small>Световые линии</small></div>
+      </figure>
+      <figure class="gal rv">
+        <img src="img/gloss.jpg" alt="Кухня с глянцевым потолком" loading="lazy">
+        <div class="gal-label">Кухня, 14 м²<small>Глянец</small></div>
+      </figure>
+      <figure class="gal rv">
+        <img src="img/mat.jpg" alt="Спальня с матовым потолком" loading="lazy">
+        <div class="gal-label">Спальня, 22 м²<small>Матовый</small></div>
+      </figure>
+      <figure class="gal rv">
+        <img src="img/twolevel.jpg" alt="Двухуровневый потолок в гостиной" loading="lazy">
+        <div class="gal-label">Гостиная, 34 м²<small>Двухуровневый</small></div>
+      </figure>
+      <figure class="gal rv">
+        <img src="img/bath.jpg" alt="Ванная с влагостойким потолком" loading="lazy">
+        <div class="gal-label">Ванная, 9 м²<small>Влагостойкий</small></div>
+      </figure>
+      <figure class="gal rv">
+        <img src="img/hero.jpg" alt="Потолок с подсветкой по периметру" loading="lazy">
+        <div class="gal-label">Офис, 96 м²<small>Подсветка по периметру</small></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="prices" class="prices">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="sec-eyebrow">Стоимость</div>
+      <h2>Цены</h2>
+      <p>Указана цена за м² с монтажом. Замер и консультация — бесплатно.</p>
+    </div>
+    <div class="price-grid">
+      <div class="pcard rv">
+        <h3>Матовый</h3>
+        <div class="pnum">450 <small>₽ / м²</small></div>
+        <ul>
+          <li>Полотно MSD Premium</li>
+          <li>Монтаж включён</li>
+          <li>Уборка после работы</li>
+          <li>Гарантия 10 лет</li>
+        </ul>
+      </div>
+      <div class="pcard best rv">
+        <div class="best-tag">Выбирают чаще</div>
+        <h3>Глянцевый</h3>
+        <div class="pnum">590 <small>₽ / м²</small></div>
+        <ul>
+          <li>Полотно Pongs, Германия</li>
+          <li>Монтаж включён</li>
+          <li>Скрытый багет</li>
+          <li>Гарантия 15 лет</li>
+        </ul>
+      </div>
+      <div class="pcard rv">
+        <h3>С подсветкой</h3>
+        <div class="pnum">890 <small>₽ / м²</small></div>
+        <ul>
+          <li>Световой профиль</li>
+          <li>Светильники в комплекте</li>
+          <li>Монтаж электрики</li>
+          <li>Гарантия 15 лет</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="calc">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="sec-eyebrow">Калькулятор</div>
+      <h2>Посчитайте сами</h2>
+      <p>Введите площадь и тип — примерная стоимость появится сразу.</p>
+    </div>
+    <div class="calc-wrap rv">
+      <div>
+        <div class="field">
+          <label>Площадь, м²</label>
+          <input id="area" type="number" value="20" min="1" max="500" inputmode="numeric">
+        </div>
+        <div class="field">
+          <label>Тип потолка</label>
+          <select id="type">
+            <option value="450">Матовый — 450 ₽/м²</option>
+            <option value="590">Глянцевый — 590 ₽/м²</option>
+            <option value="890">С подсветкой — 890 ₽/м²</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Количество комнат</label>
+          <select id="rooms">
+            <option value="0">Одна</option>
+            <option value="1500">Две (+1 500 ₽)</option>
+            <option value="2800">Три и больше (+2 800 ₽)</option>
+          </select>
+        </div>
+      </div>
+      <div class="calc-res">
+        <div class="cap">Примерная стоимость</div>
+        <div class="sum" id="sum">9 000 ₽</div>
+        <div class="note">Точную цену назовёт замерщик. Замер бесплатный, приезд в день обращения.</div>
+        <a class="btn btn-main" style="margin-top:26px;text-align:center" href="tel:+73912000000">Заказать замер</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="sec-eyebrow">Вопросы</div>
+      <h2>Частые вопросы</h2>
+    </div>
+    <details class="faq-item" open>
+      <summary>Сколько длится монтаж?</summary>
+      <p>Стандартная комната 18–25 м² — 3–4 часа. Квартира целиком — один рабочий день. Мебель сдвигаем сами, выносить ничего не нужно.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Что будет, если сверху затопят?</summary>
+      <p>ПВХ-полотно выдерживает до 100 литров на м² — вода соберётся «пузырём», не зальёт мебель. Потом мы сливаем воду и просушиваем полотно. Обычно после этого потолок как новый.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Нужен ли замер и сколько он стоит?</summary>
+      <p>Замер бесплатный и ни к чему не обязывает. Замерщик приезжает в удобное время, показывает образцы полотен, называет точную цену на месте.</p>
+    </details>
+    <details class="faq-item">
+      <summary>Работаете с юридическими лицами?</summary>
+      <p>Да. Работаем по договору, даём полный пакет документов, безналичный расчёт. Для офисов и коммерческих помещений — отдельные условия.</p>
+    </details>
+  </div>
+</section>
+
+<section class="cta-sec">
+  <div class="cta-bg"><img src="img/led.jpg" alt=""></div>
+  <div class="wrap">
+    <div class="cta-inner">
+      <h2>Замер бесплатно<br>в день обращения</h2>
+      <p>Позвоните — назовём цену сразу по телефону, если знаете площадь.</p>
+      <a class="cta-phone" href="tel:+73912000000">+7 (391) 200-00-00</a>
+      <div class="cta-sub">Ежедневно 9:00–21:00 · Красноярск и пригород</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div><b>ПОТОЛОК35</b> · Натяжные потолки в Красноярске</div>
+    <div>Работаем ежедневно 9:00–21:00</div>
+  </div>
+</footer>
+
+<script>
+const area = document.getElementById('area');
+const type = document.getElementById('type');
+const rooms = document.getElementById('rooms');
+const sum  = document.getElementById('sum');
+
+function calc(){
+  const a = parseFloat(area.value) || 0;
+  const t = parseFloat(type.value) || 0;
+  const r = parseFloat(rooms.value) || 0;
+  const total = Math.round(a * t + r);
+  sum.textContent = total.toLocaleString('ru-RU') + ' ₽';
+}
+[area, type, rooms].forEach(el => {
+  el.addEventListener('input', calc);
+  el.addEventListener('change', calc);
+});
+calc();
+
+const hdr = document.getElementById('hdr');
+addEventListener('scroll', () => {
+  hdr.classList.toggle('solid', scrollY > 40);
+}, {passive:true});
+
+const io = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('on'), i * 70);
+      io.unobserve(e.target);
+    }
+  });
+}, {threshold:0.12, rootMargin:'0px 0px -60px 0px'});
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+/* ---------- HERO 3D: наклон, параллакс, световая LED-линия ---------- */
+(function(){
+  const hero = document.getElementById('hero');
+  const stage = document.getElementById('heroStage');
+  const word = document.getElementById('heroWord');
+  if (!hero || !stage || !word) return;
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  requestAnimationFrame(() => stage.classList.add('in'));
+  if (reduce) return;
+
+  let tx = 0, ty = 0, cx = 0, cy = 0, raf = 0;
+  const fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  function tick(){
+    cx += (tx - cx) * 0.1;
+    cy += (ty - cy) * 0.1;
+    word.style.setProperty('--rx', cx.toFixed(2) + 'deg');
+    word.style.setProperty('--ry', cy.toFixed(2) + 'deg');
+    if (Math.abs(tx - cx) > 0.04 || Math.abs(ty - cy) > 0.04) raf = requestAnimationFrame(tick);
+    else raf = 0;
+  }
+  if (fine) {
+    hero.addEventListener('pointermove', (e) => {
+      const r = hero.getBoundingClientRect();
+      ty = ((e.clientX - r.left) / r.width - 0.5) * 14;
+      tx = -((e.clientY - r.top) / r.height - 0.5) * 9;
+      if (!raf) raf = requestAnimationFrame(tick);
+    });
+    hero.addEventListener('pointerleave', () => { tx = 0; ty = 0; if (!raf) raf = requestAnimationFrame(tick); });
+  }
+
+  const bgImg = hero.querySelector('.hero-bg img');
+  let sTick = false;
+  window.addEventListener('scroll', () => {
+    if (sTick) return;
+    sTick = true;
+    requestAnimationFrame(() => {
+      const y = window.pageYOffset || 0;
+      if (y < window.innerHeight * 1.3) {
+        if (bgImg) bgImg.style.transform = 'scale(1.08) translate3d(0,' + (y * 0.12).toFixed(1) + 'px,0)';
+        stage.style.translate = '0 ' + (y * -0.06).toFixed(1) + 'px';
+      }
+      sTick = false;
+    });
+  }, { passive: true });
+
+  const cv = document.getElementById('heroFx');
+  if (!cv || !cv.getContext) return;
+  const ctx = cv.getContext('2d');
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const narrow = window.matchMedia('(max-width: 820px)').matches;
+  let W = 0, H = 0, box = null;
+
+  function measure(){
+    const hr = hero.getBoundingClientRect();
+    const sr = stage.getBoundingClientRect();
+    W = cv.width = Math.max(1, Math.round(hr.width * dpr));
+    H = cv.height = Math.max(1, Math.round(hr.height * dpr));
+    cv.style.width = hr.width + 'px';
+    cv.style.height = hr.height + 'px';
+    box = { x: (sr.left - hr.left) * dpr, y: (sr.top - hr.top) * dpr, w: sr.width * dpr, h: sr.height * dpr };
+  }
+  measure();
+
+  const beams = [];
+  const dust = [];
+  function makeBeam(){
+    const dir = Math.random() < 0.5 ? 1 : -1;
+    const len = box.w * (0.14 + Math.random() * 0.16);
+    return {
+      dir: dir, len: len,
+      speed: box.w * (0.32 + Math.random() * 0.42),
+      y: box.y + box.h * (0.08 + Math.random() * 0.6),
+      x: dir > 0 ? box.x - len * (0.2 + Math.random() * 1.6) : box.x + box.w + len * (0.2 + Math.random() * 1.6),
+      phase: Math.random() * 6.28,
+      amp: box.h * (0.02 + Math.random() * 0.04)
+    };
+  }
+  function makeDust(){
+    return {
+      x: box.x + Math.random() * box.w,
+      y: box.y + box.h * (0.1 + Math.random() * 0.9),
+      r: (0.8 + Math.random() * 1.8) * dpr,
+      v: box.h * 0.015 + Math.random() * box.h * 0.03,
+      a: 0.15 + Math.random() * 0.45,
+      ph: Math.random() * 6.28
+    };
+  }
+  function seed(){
+    beams.length = 0; dust.length = 0;
+    const nb = narrow ? 2 : 4, nd = narrow ? 10 : 22;
+    for (let i = 0; i < nb; i++) beams.push(makeBeam());
+    for (let i = 0; i < nd; i++) dust.push(makeDust());
+  }
+  seed();
+  window.addEventListener('resize', () => { measure(); seed(); });
+
+  let last = performance.now();
+  const minDt = narrow ? 1 / 32 : 0;
+  function frame(now){
+    const dt = Math.min(0.05, (now - last) / 1000 || 0);
+    last = now;
+    if (minDt && dt < minDt) { requestAnimationFrame(frame); return; }
+    ctx.clearRect(0, 0, W, H);
+    ctx.globalCompositeOperation = 'lighter';
+
+    for (const d of dust) {
+      d.y -= d.v * dt;
+      d.ph += dt * 1.3;
+      const dx = d.x + Math.sin(d.ph) * 6 * dpr;
+      if (d.y < box.y - 10 * dpr) { d.y = box.y + box.h + 10 * dpr; d.x = box.x + Math.random() * box.w; }
+      ctx.beginPath();
+      ctx.fillStyle = 'rgba(120,235,222,' + d.a + ')';
+      ctx.arc(dx, d.y, d.r, 0, 6.2832);
+      ctx.fill();
+    }
+
+    for (const b of beams) {
+      b.x += b.speed * b.dir * dt;
+      b.phase += dt * 2.2;
+      const outR = b.x - b.len > box.x + box.w + b.len * 0.6;
+      const outL = b.x + b.len < box.x - b.len * 0.6;
+      if ((b.dir > 0 && outR) || (b.dir < 0 && outL)) {
+        const nb = makeBeam();
+        b.dir = nb.dir; b.len = nb.len; b.speed = nb.speed; b.y = nb.y; b.phase = nb.phase; b.amp = nb.amp;
+        b.x = nb.dir > 0 ? box.x - b.len * (0.3 + Math.random() * 0.9) : box.x + box.w + b.len * (0.3 + Math.random() * 0.9);
+      }
+      const y = b.y + Math.sin(b.phase) * b.amp;
+      const headX = b.x;
+      const tailX = b.x - b.dir * b.len;
+      const g = ctx.createLinearGradient(tailX, y, headX, y);
+      g.addColorStop(0, 'rgba(94,220,206,0)');
+      g.addColorStop(0.65, 'rgba(94,220,206,.28)');
+      g.addColorStop(1, 'rgba(210,255,250,.95)');
+      ctx.save();
+      ctx.strokeStyle = g;
+      ctx.lineWidth = 1.6 * dpr;
+      ctx.shadowColor = 'rgba(94,220,206,.9)';
+      ctx.shadowBlur = (narrow ? 10 : 18) * dpr;
+      ctx.beginPath();
+      ctx.moveTo(tailX, y);
+      ctx.lineTo(headX, y);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.fillStyle = 'rgba(220,255,250,.95)';
+      ctx.arc(headX, y, 2.1 * dpr, 0, 6.2832);
+      ctx.fill();
+      ctx.restore();
+    }
+    ctx.globalCompositeOperation = 'source-over';
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+
+/* ---------- 3D-ИСТОРИЯ ПОТОЛКА: кадры и этапы по скроллу ---------- */
+(function(){
+  const story = document.getElementById('ceiling');
+  const img = document.getElementById('ceilFrame');
+  const bar = document.getElementById('ceilBar');
+  if (!story || !img) return;
+  const steps = Array.from(story.querySelectorAll('.ceil-step'));
+  const N = 40;
+  const framePath = (i) => 'img/ceiling/frame-' + String(i).padStart(2, '0') + '.webp';
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (reduce) {
+    img.src = framePath(N - 1);
+    steps.forEach((s) => s.classList.add('is-active'));
+    return;
+  }
+
+  let curFrame = -1, curStep = -1, ticking = false, loaded = false;
+  function preload(){
+    if (loaded) return;
+    loaded = true;
+    for (let i = 0; i < N; i++) {
+      const im = new Image();
+      im.decoding = 'async';
+      im.src = framePath(i);
+    }
+  }
+  if ('IntersectionObserver' in window) {
+    const pre = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { preload(); pre.disconnect(); } });
+    }, { rootMargin: '80% 0px' });
+    pre.observe(story);
+  } else {
+    window.addEventListener('load', preload);
+  }
+
+  function setStep(i){
+    if (i === curStep) return;
+    curStep = i;
+    steps.forEach((s, k) => s.classList.toggle('is-active', k === i));
+  }
+  function update(){
+    ticking = false;
+    const rect = story.getBoundingClientRect();
+    const total = story.offsetHeight - window.innerHeight;
+    let p = total > 0 ? -rect.top / total : 0;
+    p = Math.max(0, Math.min(1, p));
+    story.classList.toggle('is-out', p > 0.94);
+    story.style.setProperty('--py', (p * 28 - 14).toFixed(1) + 'px');
+    const idx = Math.round(p * (N - 1));
+    if (idx !== curFrame) {
+      curFrame = idx;
+      img.src = framePath(idx);
+    }
+    setStep(p < 0.28 ? 0 : p < 0.55 ? 1 : p < 0.8 ? 2 : 3);
+    if (bar) bar.style.width = (p * 100).toFixed(1) + '%';
+  }
+  function onScroll(){
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(update);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  setStep(0);
+  update();
+})();
+</script>
+</body>
+</html>
