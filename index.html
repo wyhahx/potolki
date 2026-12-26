@@ -46,7 +46,7 @@ header.solid{background:rgba(8,11,15,.96)}
 .logo{font-family:'Unbounded',sans-serif;font-weight:800;font-size:19px;letter-spacing:-.5px;white-space:nowrap}
 .logo span{color:var(--accent)}
 .nav-links{display:flex;gap:30px;list-style:none}
-.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:600;transition:color .2s;position:relative}
+.nav-links a{display:inline-flex;align-items:center;min-height:44px;color:var(--muted);text-decoration:none;font-size:14px;font-weight:600;transition:color .2s;position:relative}
 .nav-links a::after{
   content:'';position:absolute;bottom:-4px;left:0;width:0;height:2px;
   background:var(--accent);transition:width .25s;
@@ -346,11 +346,11 @@ h1 em{font-style:normal;color:var(--accent);position:relative}
   .ceil-story__wrap{gap:10px}
   .ceil-head h2{font-size:24px;letter-spacing:-.8px}
   .ceil-screen{border-radius:16px}
-  .ceil-tag{left:10px;top:10px;padding:5px 10px;font-size:9px}
-  .ceil-steps{min-height:190px}
-  .ceil-step__n{font-size:10px;margin-bottom:6px}
+  .ceil-tag{left:10px;top:10px;padding:5px 10px;font-size:10px}
+  .ceil-steps{min-height:214px}
+  .ceil-step__n{font-size:11px;margin-bottom:6px}
   .ceil-step h3{font-size:18px;margin-bottom:6px}
-  .ceil-step p{font-size:13px;line-height:1.5;margin-bottom:10px}
+  .ceil-step p{font-size:15px;line-height:1.5;margin-bottom:10px}
   .ceil-step__who span{font-size:11px;padding:5px 10px}
   .ceil-crew{gap:10px;padding:10px 12px;border-radius:14px}
   .ceil-crew__faces span{width:28px;height:28px;font-size:9.5px}
@@ -607,10 +607,11 @@ section>.wrap{position:relative;z-index:1}
   .svc{min-height:280px}
   .cta-inner{padding:80px 0}
   .scroll-hint{display:none}
-  .ceil-step p{font-size:14.5px}
-  .ceil-crew p{font-size:13px}
+  .ceil-step p{font-size:15px}
+  .ceil-crew p{font-size:13.5px}
   .ceil-step__n{font-size:11px}
   .ceil-step__who span{font-size:12px}
+  .nav-links a{min-height:44px}
 }
 @media(max-width:560px){
   .gal-grid{grid-template-columns:1fr}
